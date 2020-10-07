@@ -1,4 +1,3 @@
-# End-User License Agreement (EULA) of SequenceDiagramDisplay plugin for Confluence
 
 This End-User License Agreement ("EULA") is a legal agreement between you and Vladimir Turov.
 
